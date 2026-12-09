@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription</title>
+</head>
+
+<body>
+
+    <!-- PARTIE 1 : le formulaire -->
+    <form id="formulaire">
+        <h1>Inscription</h1>
+
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" required>
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <br><br>
+
+        <label for="motdepasse">Mot de passe</label>
+        <input type="password" id="motdepasse" required minlength="8">
+        <br><br>
+
+        <label for="telephone">Téléphone</label>
+        <input type="tel" id="telephone">
+        <br><br>
+
+        <button type="submit">Suivant</button>
+    </form>
+
+    <!-- PARTIE 2 : le message (caché au début) -->
+    <div id="bienvenue" hidden>
+        <h1>Bienvenue, <span id="nom-affiche"></span> !</h1>
+        <p>Ton inscription est terminée.</p>
+    </div>
+
+    <!-- PARTIE 3 : le JavaScript -->
+    <script>
+        document.getElementById("formulaire").addEventListener("submit", function (e) {
+            e.preventDefault();
+            document.getElementById("nom-affiche").textContent = document.getElementById("nom").value;
+            document.getElementById("formulaire").hidden = true;
+            document.getElementById("bienvenue").hidden = false;
+        });
+    </script>
+
+</body>
+
+</html>

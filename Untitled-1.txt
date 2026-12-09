@@ -1,0 +1,1 @@
+n=int(input(DeprecationWarning("input() is not supported in this environment. Please provide input through command-line arguments or other means.")))
