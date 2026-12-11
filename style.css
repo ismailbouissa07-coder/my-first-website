@@ -13,13 +13,13 @@ table {
 
 th,
 td {
-    border: 1px solid #ccc;
+    border: 1px solid #cccccc;
     padding: 10px;
     text-align: center;
 }
 
 th {
-    background: #2c7be5;
+    background: #98930a;
     color: white;
 }
 
