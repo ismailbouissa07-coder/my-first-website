@@ -20,7 +20,7 @@ td {
 
 th {
     background: #98930a;
-    color: white;
+    color: rgb(160, 21, 21);
 }
 
 tr:nth-child(even) {
