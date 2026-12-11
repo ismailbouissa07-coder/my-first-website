@@ -8,7 +8,7 @@ table {
     border-collapse: collapse;
     width: 100%;
     max-width: 600px;
-    background: white;
+    background: rgb(191, 29, 29);
 }
 
 th,
